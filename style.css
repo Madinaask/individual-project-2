@@ -1,0 +1,590 @@
+/* сброс */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Rubik', sans-serif;
+  color: #222;
+  background: #f9f9f9;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* кнопки */
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+}
+
+.btn-primary {
+  background: #db1278;
+  color: #fff;
+  border-color: #db1278;
+}
+
+.btn-primary:hover {
+  background: #e83d9b;
+}
+
+.btn-outline {
+  background: transparent;
+  color: #222;
+  border-color: #222;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 25px;
+}
+
+.badge {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #222;
+  color: #fff;
+  display: inline-block;
+  text-align: center;
+  line-height: 48px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin-bottom: 14px;
+}
+
+
+/* ---ШАПКА --- */
+
+.header {
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+}
+
+.logo {
+  font-family: 'Nunito', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  color: #222;
+}
+
+.logo-name {
+  position: relative;
+  padding-bottom: 5px;
+}
+
+.logo-name::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 40px;
+  height: 2px;
+  background: #db1278;
+}
+
+.logo-dot {
+  color: #db1278;
+}
+
+.logo-tagline {
+  font-family: 'Rubik', sans-serif;
+  font-size: 0.55rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+/* навигация */
+.nav {
+  display: flex;
+  gap: 8px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #222;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #db1278;
+}
+
+
+/* ---СЛАЙДЕР --- */
+
+.slider-section {
+  background: #fff;
+}
+
+.slider {
+  position: relative;
+  overflow: hidden;
+}
+
+.slider-track {
+  display: flex;
+}
+
+.slider-slide {
+  min-width: 100%;
+  height: 92vh;
+  position: relative;
+  background-size: cover;
+  background-position: center 30%;
+}
+
+.slide-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.slide-1 {
+  background-image: url('https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=1200');
+}
+
+.slide-2 {
+  background-image: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200');
+}
+
+.slide-3 {
+  background-image: url('https://images.unsplash.com/photo-1543269865-cbf427effbad?w=1200');
+}
+
+.slide-content {
+  position: relative;
+  color: #fff;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 20px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.slide-content h1 {
+  font-family: 'Nunito', sans-serif;
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin-bottom: 16px;
+  line-height: 1.2;
+  max-width: 550px;
+}
+
+.slide-content p {
+  font-size: 1.05rem;
+  line-height: 1.5;
+  margin-bottom: 22px;
+  max-width: 480px;
+}
+
+.slide-btn {
+  padding: 12px 32px;
+}
+
+/* кнопки слайдера */
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  width: 48px;
+  height: 48px;
+  font-size: 1rem;
+  cursor: pointer;
+  color: #fff;
+}
+
+.slider-prev {
+  left: 20px;
+}
+
+.slider-next {
+  right: 20px;
+}
+
+.slider-dots {
+  position: absolute;
+  bottom: 90px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+}
+
+.slider-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  border: none;
+  cursor: pointer;
+}
+
+.slider-dot.active {
+  background: #fff;
+}
+
+/* статистика */
+.stats {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 24px 0;
+  z-index: 2;
+}
+
+.stats-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+}
+
+.stat-number {
+  display: block;
+  font-family: 'Nunito', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.stat-label {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.9rem;
+}
+
+
+/* ---КУРСЫ --- */
+
+.courses {
+  padding: 60px 0;
+  background: #fff;
+}
+
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.course-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.course-title {
+  font-size: 1.3rem;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.course-desc {
+  color: #777;
+  margin-bottom: 16px;
+  flex: 1;
+  font-size: 0.95rem;
+}
+
+.course-info {
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  color: #777;
+}
+
+.course-prices {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 20px;
+}
+
+.course-price {
+  font-weight: 700;
+  color: #db1278;
+  font-size: 0.95rem;
+}
+
+.price-individual {
+  color: #222;
+}
+
+.course-btn {
+  width: 100%;
+}
+
+.course-card-active {
+  border-color: #db1278;
+  background: #fdf2f8;
+}
+
+
+/* ---ФОРМА --- */
+
+.enrollment {
+  padding: 50px 0;
+  background: #f9f9f9;
+}
+
+.form {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+.form-input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #fff;
+  color: #222;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #db1278;
+}
+
+.form-input.error {
+  border-color: #dc3545;
+}
+
+.form-error {
+  display: block;
+  color: #dc3545;
+  font-size: 0.85rem;
+  margin-top: 4px;
+  min-height: 1.2em;
+}
+
+.form-submit {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.form-success {
+  display: none;
+  text-align: center;
+  padding: 20px;
+  background: #d4edda;
+  color: #155724;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.form-success.show {
+  display: block;
+}
+
+
+/* ---ОТЗЫВЫ --- */
+
+.testimonials {
+  padding: 50px 0;
+  background: #f9f9f9;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.testimonial-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.testimonial-text {
+  color: #222;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.testimonial-author {
+  border-top: 1px solid #e0e0e0;
+  padding-top: 12px;
+}
+
+.testimonial-name {
+  display: block;
+  font-weight: 700;
+  color: #222;
+}
+
+.testimonial-course {
+  font-size: 0.85rem;
+  color: #777;
+}
+
+/* ---FAQ --- */
+
+.faq {
+  padding: 55px 0;
+  background: #fff;
+}
+
+.faq-list {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.faq-question {
+  width: 100%;
+  padding: 16px 20px;
+  background: none;
+  border: none;
+  text-align: left;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #222;
+}
+
+.faq-chevron {
+  font-size: 0.75rem;
+  color: #777;
+}
+
+.faq-item.active .faq-chevron {
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  display: none;
+}
+
+.faq-item.active .faq-answer {
+  display: block;
+}
+
+.faq-answer p {
+  padding: 0 20px 16px;
+  color: #777;
+}
+
+
+/* ---ФУТЕР --- */
+
+.footer {
+  background: #222;
+  color: rgba(255, 255, 255, 0.85);
+  padding: 40px 0 30px;
+}
+
+.footer-inner {
+  text-align: center;
+}
+
+.footer-inner .logo {
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.logo-light {
+  color: #fff;
+}
+
+.logo-light .logo-name::after {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.footer-inner p {
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+.footer-socials {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.footer-social {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  font-size: 1.3rem;
+}
+
+.copyright {
+  margin-top: 15px;
+  font-size: 0.85rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  padding-top: 15px;
+}

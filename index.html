@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Koshpendi — Курсы английского языка в Алматы</title>
+  <!-- шрифты -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Rubik:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <!-- иконки font awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- шапка -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#" class="logo logo-bright">
+        <span class="logo-name">Koshpendi<span class="logo-dot">.</span></span>
+        <span class="logo-tagline">English School</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#hero" class="nav-link active">Главная</a>
+        <a href="#courses" class="nav-link">Программы</a>
+        <a href="#enrollment" class="nav-link">Заявка</a>
+        <a href="#faq" class="nav-link">Вопросы</a>
+        <a href="#contacts" class="nav-link">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- слайдер (главная секция) -->
+  <section class="slider-section" id="hero">
+    <div class="slider">
+      <div class="slider-track">
+        <div class="slider-slide slide-1">
+          <div class="slide-overlay"></div>
+          <div class="slide-content">
+            <h1>Английский, который открывает двери</h1>
+            <p>Курсы для всех уровней в Алматы. Опытные преподаватели, гибкий график и доступные цены.</p>
+            <a href="#enrollment" class="btn btn-primary slide-btn">Записаться</a>
+          </div>
+        </div>
+        <div class="slider-slide slide-2">
+          <div class="slide-overlay"></div>
+          <div class="slide-content">
+            <h1>Групповые занятия</h1>
+            <p>Маленькие группы до 8 человек — каждый студент получает внимание преподавателя</p>
+            <a href="#courses" class="btn btn-primary slide-btn">Наши курсы</a>
+          </div>
+        </div>
+        <div class="slider-slide slide-3">
+          <div class="slide-overlay"></div>
+          <div class="slide-content">
+            <h1>Разговорные клубы</h1>
+            <p>Практика общения с носителями языка каждую неделю для всех уровней</p>
+            <a href="#enrollment" class="btn btn-primary slide-btn">Попробовать</a>
+          </div>
+        </div>
+      </div>
+      <button class="slider-btn slider-prev"><i class="fas fa-chevron-left"></i></button>
+      <button class="slider-btn slider-next"><i class="fas fa-chevron-right"></i></button>
+      <div class="slider-dots">
+        <button class="slider-dot active"></button>
+        <button class="slider-dot"></button>
+        <button class="slider-dot"></button>
+      </div>
+      <!-- статистика -->
+      <div class="stats">
+        <div class="stats-inner">
+          <div class="stat-item">
+            <span class="stat-number">500+</span>
+            <span class="stat-label">студентов</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">12</span>
+            <span class="stat-label">преподавателей</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">5</span>
+            <span class="stat-label">лет опыта</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">4.8</span>
+            <span class="stat-label">средний балл</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- курсы -->
+  <section class="courses" id="courses">
+    <div class="container">
+      <h2 class="section-title">Наши программы</h2>
+      <div class="courses-grid">
+
+        <div class="course-card">
+          <div class="badge">A1</div>
+          <h3 class="course-title">Beginner</h3>
+          <p class="course-desc">Для тех, кто начинает с нуля. Основы грамматики, базовая лексика и простые диалоги.</p>
+          <div class="course-info"><span>3 месяца</span></div>
+          <div class="course-prices">
+            <span class="course-price">Групповые: 45 000 &#8376;/мес</span>
+            <span class="course-price price-individual">Индивидуальные: 90 000 &#8376;/мес</span>
+          </div>
+          <button class="btn btn-outline course-btn">Подробнее</button>
+        </div>
+
+        <div class="course-card">
+          <div class="badge">A2</div>
+          <h3 class="course-title">Elementary</h3>
+          <p class="course-desc">Расширение словарного запаса, базовые разговорные навыки и понимание простых текстов.
+          </p>
+          <div class="course-info"><span>3 месяца</span></div>
+          <div class="course-prices">
+            <span class="course-price">Групповые: 50 000 &#8376;/мес</span>
+            <span class="course-price price-individual">Индивидуальные: 100 000 &#8376;/мес</span>
+          </div>
+          <button class="btn btn-outline course-btn">Подробнее</button>
+        </div>
+
+        <div class="course-card">
+          <div class="badge">B1</div>
+          <h3 class="course-title">Intermediate</h3>
+          <p class="course-desc">Разговорные навыки, основные времена, деловая переписка и уверенное общение.</p>
+          <div class="course-info"><span>3 месяца</span></div>
+          <div class="course-prices">
+            <span class="course-price">Групповые: 55 000 &#8376;/мес</span>
+            <span class="course-price price-individual">Индивидуальные: 110 000 &#8376;/мес</span>
+          </div>
+          <button class="btn btn-outline course-btn">Подробнее</button>
+        </div>
+
+        <div class="course-card">
+          <div class="badge">C1</div>
+          <h3 class="course-title">Advanced</h3>
+          <p class="course-desc">Академический и профессиональный английский. Подготовка к IELTS и TOEFL.</p>
+          <div class="course-info"><span>5 месяцев</span></div>
+          <div class="course-prices">
+            <span class="course-price">Групповые: 70 000 &#8376;/мес</span>
+            <span class="course-price price-individual">Индивидуальные: 140 000 &#8376;/мес</span>
+          </div>
+          <button class="btn btn-outline course-btn">Подробнее</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- форма -->
+  <section class="enrollment" id="enrollment">
+    <div class="container">
+      <h2 class="section-title">Запись на курс</h2>
+      <form class="form" id="enrollment-form">
+        <div class="form-group">
+          <label class="form-label" for="name">Имя *</label>
+          <input class="form-input" type="text" id="name" name="name" placeholder="Введите ваше имя">
+          <span class="form-error" id="name-error"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="phone">Телефон *</label>
+          <input class="form-input" type="tel" id="phone" name="phone" placeholder="+7 XXX XXX XX XX">
+          <span class="form-error" id="phone-error"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="email">Email *</label>
+          <input class="form-input" type="email" id="email" name="email" placeholder="example@mail.com">
+          <span class="form-error" id="email-error"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="course">Курс *</label>
+          <select class="form-input form-select" id="course" name="course">
+            <option value="">Выберите курс</option>
+            <option value="beginner">Beginner (A1)</option>
+            <option value="elementary">Elementary (A2)</option>
+            <option value="intermediate">Intermediate (B1)</option>
+            <option value="advanced">Advanced (C1)</option>
+          </select>
+          <span class="form-error" id="course-error"></span>
+        </div>
+        <button class="btn btn-primary form-submit" type="submit">Отправить заявку</button>
+        <div class="form-success" id="form-success">Заявка успешно отправлена! Мы свяжемся с вами в ближайшее время.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- отзывы -->
+  <section class="testimonials">
+    <div class="container">
+      <h2 class="section-title">Отзывы наших студентов</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <p class="testimonial-text">Начала с нуля и за 4 месяца заговорила на английском. Преподаватели объясняют
+            понятно и терпеливо. Очень довольна!</p>
+          <div class="testimonial-author">
+            <span class="testimonial-name">Айгерим К.</span>
+            <span class="testimonial-course">Beginner → Elementary</span>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="testimonial-text">Благодаря Koshpendi сдал IELTS на 7.0. Разговорные клубы очень помогли побороть
+            языковой барьер.</p>
+          <div class="testimonial-author">
+            <span class="testimonial-name">Дамир С.</span>
+            <span class="testimonial-course">Advanced</span>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="testimonial-text">Удобный график, маленькие группы и отличная атмосфера. Хожу уже полгода и не
+            собираюсь останавливаться.</p>
+          <div class="testimonial-author">
+            <span class="testimonial-name">Мадина Т.</span>
+            <span class="testimonial-course">Intermediate</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- вопросы -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <h2 class="section-title">Часто задаваемые вопросы</h2>
+      <div class="faq-list" id="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">Какой формат занятий?<span class="faq-chevron">&#9660;</span></button>
+          <div class="faq-answer">
+            <p>Занятия проходят в группах до 8 человек или индивидуально. Доступны как очные занятия в нашем офисе в
+              Алматы, так и онлайн-уроки через Zoom. Каждое занятие длится 90 минут.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Как определить свой уровень?<span class="faq-chevron">&#9660;</span></button>
+          <div class="faq-answer">
+            <p>Перед началом обучения мы проводим бесплатное тестирование, которое включает письменный тест и устное
+              собеседование с преподавателем. По результатам мы подберём оптимальную группу для вас.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Выдаётся ли сертификат?<span class="faq-chevron">&#9660;</span></button>
+          <div class="faq-answer">
+            <p>По окончании каждого уровня вы получаете сертификат нашей школы. Также мы являемся авторизованным центром
+              подготовки к IELTS и можем помочь с регистрацией на экзамен.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Есть ли пробное занятие?<span class="faq-chevron">&#9660;</span></button>
+          <div class="faq-answer">
+            <p>Да! Первое пробное занятие — бесплатно. Вы сможете познакомиться с преподавателем, оценить формат
+              обучения и задать все интересующие вопросы.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- футер -->
+  <footer class="footer" id="contacts">
+    <div class="container footer-inner">
+      <a href="#" class="logo logo-light">
+        <span class="logo-name">Koshpendi<span class="logo-dot">.</span></span>
+        <span class="logo-tagline">English School</span>
+      </a>
+      <p>г. Алматы, ул. Абая 52, офис 301</p>
+      <p>+7 (727) 123-45-67 | info@koshpendi.kz</p>
+      <p>Пн–Пт: 9:00–21:00, Сб: 10:00–18:00</p>
+      <div class="footer-socials">
+        <a href="#" class="footer-social"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="footer-social"><i class="fab fa-telegram"></i></a>
+        <a href="#" class="footer-social"><i class="fab fa-whatsapp"></i></a>
+      </div>
+      <p class="copyright">&copy; 2026 Koshpendi. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
